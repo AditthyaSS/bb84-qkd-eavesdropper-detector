@@ -6,8 +6,6 @@ quantifies how well the alarm separates *noise* from *attack*, and tests a noise
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AditthyaSS/bb84-qkd-eavesdropper-detector/blob/main/notebooks/BB84_QKD_Simulator.ipynb)
 
-> Replace `AditthyaSS` in this badge (and in `tools/build_notebook.py`) after you push the repo.
-
 ## 1. The problem and the idea (plain English)
 
 * **Problem.** Today's key exchange (RSA, Diffie-Hellman, ECC) relies on maths a future quantum computer (Shor's algorithm) can break. On an
