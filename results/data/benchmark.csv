@@ -1,0 +1,6 @@
+scenario,sifted_len,measured_qber_pct,sem_pct,handbook_qber_pct,measured_action,handbook_action,action_match,trials
+Ideal channel (no Eve),253.1,0.0,0.0,0.0,ACCEPT,ACCEPT,True,30
+Partial eavesdropping (p_eve=0.5),257.4,12.04373174476623,0.7338466195192987,12.5,ABORT,ABORT,True,30
+Full intercept-resend (p_eve=1.0),258.43333333333334,24.700856760606218,1.0468219450607383,25.0,ABORT,ABORT,True,30
+"Noisy channel, 2% gate+readout, no Eve",253.26666666666668,3.577369663080148,0.5449085919137314,2.5,ACCEPT,ACCEPT,True,30
+Noisy channel + full attack,257.6333333333333,27.59217194194834,1.035141269889244,26.8,ABORT,ABORT,True,30
