@@ -32,7 +32,7 @@ quantifies how well the alarm separates *noise* from *attack*, and tests a noise
 | `notebooks/BB84_QKD_Simulator.ipynb` | self-contained Colab notebook (screenshot-ready outputs, Eve slider) |
 | `tests/test_bb84.py` | 32 pytest tests (unit + statistical) |
 | `results/` | `figures/` (PNG), `data/` (CSV of every experiment) |
-| `docs/` | `PPT_CONTENT.md`, `VIVA_QA.md`, `SCREENSHOT_CHECKLIST.md` |
+| `docs/` | `PPT_CONTENT.md`, `SCREENSHOT_CHECKLIST.md` |
 | `tools/` | `build_notebook.py`, `make_figures.py` |
 
 ## 3. Quick start
