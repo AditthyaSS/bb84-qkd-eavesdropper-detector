@@ -1,4 +1,4 @@
-# BB84 Quantum Key Distribution & Eavesdropper Detectorrrr
+# BB84 Quantum Key Distribution & Eavesdropper Detector
 
 **Quantum Computing Virtual Internship - Project 14 (Intermediate level, research-oriented extension)**
 A Qiskit simulation of the BB84 protocol that shows a spy (Eve) always leaves a measurable trace on a quantum channel,
